@@ -1,6 +1,9 @@
-<div align-text="center">
+<div align="center">
 "Welcome to the FarmFarm !
+<br>
+<br>
 <h1>⭐프로젝트 소개⭐</h1>
+<br>
 <h3>LOGO</h3>
 <img width="20%" src="https://user-images.githubusercontent.com/110653581/211261183-d81f920a-4ad2-4841-a31d-ee7a139f4525.png"/>
 </div>
